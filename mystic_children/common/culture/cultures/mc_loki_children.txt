@@ -23,9 +23,8 @@ mc_loki_children = {
     unit_gfx = { norse_unit_gfx }
     house_coa_frame = house_frame_05
 
-    ethnicities = {
+       ethnicities = {
         60 = mc_loki_pale_white
         40 = mc_loki_pale_red
     }
-}
 }

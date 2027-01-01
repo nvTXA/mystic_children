@@ -1,35 +1,64 @@
-mc_loki_pale_white = {
-    template = {
-        skin_color = { 0 20 }          # крайне светлый конец палитры (фарфор)
-        hair_color = { 235 255 }       # платина / белый
-        eye_color  = { 120 200 }       # светлая/цветная зона, без чёрного конца
+# Mystic Children — Дети Локи: этносы (фарфоровая кожа, белые/рыжие волосы, тонкие черты)
+# Формат vanilla/EPE: цвета — вес = { x1 y1 x2 y2 } (доли 0-1, доминант+рецессив),
+# гены — вес = { name = морф range = { min max } }.
+# Палитры (сверено по vanilla mediterranean / EPE berber+nubian / свежим DNA):
+#   кожа: x — тон (0 светлее); волосы: x — оттенок (0 пепел/чёрный, 0.85-1.0 рыжий), y — 0 светлее;
+#   глаза: x — оттенок (0.32 янтарь, 0.46 зелёный, 0.8 синий, 0.99 серый), y — 0 светлее / 1 темнее.
 
-        gene_bs_body_type              = { body_thin 100 200 }
-        gene_bs_nose_width             = { nose_width_neg 100 180 }
-        gene_bs_jaw_width              = { jaw_width_neg 100 180 }
-        gene_bs_chin_width             = { chin_width_neg 80 160 }
-        gene_bs_cheek_width            = { cheek_width_neg 60 140 }
-        gene_bs_cheekbone_height       = { cheekbone_height_pos 60 140 }
-        gene_bs_mouth_width            = { mouth_width_neg 40 100 }
-        gene_bs_mouth_upper_lip_size   = { mouth_upper_lip_size_neg 80 160 }
-        gene_bs_mouth_lower_lip_size   = { mouth_lower_lip_size_neg 80 160 }
-    }
+mc_loki_template = {
+	visible = no
+	template = "ethnicity_template"
+
+	# --- Тонкие черты лица ---
+	gene_chin_width = { 100 = { name = chin_width_neg range = { 0.5 0.65 } } }
+	gene_jaw_width = { 100 = { name = jaw_width_neg range = { 0.5 0.65 } } }
+	gene_mouth_width = { 100 = { name = mouth_width_neg range = { 0.45 0.6 } } }
+	gene_mouth_upper_lip_size = { 100 = { name = mouth_upper_lip_size_neg range = { 0.4 0.55 } } }
+	gene_mouth_lower_lip_size = { 100 = { name = mouth_lower_lip_size_neg range = { 0.35 0.5 } } }
+	gene_bs_cheek_width = { 100 = { name = cheek_width_neg range = { 0.4 0.55 } } }
+	gene_bs_cheek_height = { 100 = { name = cheek_height_pos range = { 0.45 0.6 } } }
+	gene_bs_cheek_forward = { 100 = { name = cheek_forward_pos range = { 0.4 0.55 } } }
+	gene_bs_nose_tip_width = { 100 = { name = nose_tip_width_neg range = { 0.45 0.6 } } }
+	gene_bs_nose_ridge_width = { 100 = { name = nose_ridge_width_neg range = { 0.4 0.55 } } }
+	gene_bs_nose_size = { 100 = { name = nose_size_neg range = { 0.35 0.5 } } }
+	face_detail_cheek_fat = { 10 = { name = cheek_fat_01_neg range = { 0.2 0.5 } } }
+
+	# --- Телосложение и рост ---
+	gene_bs_body_type = { 100 = { name = body_fat_head_fat_low range = { 0.45 0.6 } } }
+	gene_height = { 100 = { name = normal_height range = { 0.5 0.62 } } }
+
+	# --- Кожа гладкая, волосы прямые, брови тонкие ---
+	complexion = {
+		10 = { name = complexion_1 range = { 0.0 0.4 } }
+		10 = { name = complexion_2 range = { 0.0 0.4 } }
+		10 = { name = complexion_3 range = { 0.0 0.4 } }
+	}
+	gene_hair_type = { 100 = { name = hair_straight range = { 0.35 0.75 } } }
+	gene_eyebrows_shape = {
+		10 = { name = avg_spacing_low_thickness range = { 0.5 1.0 } }
+		5 = { name = avg_spacing_avg_thickness range = { 0.5 1.0 } }
+	}
+	gene_eyebrows_fullness = { 10 = { name = layer_2_low_thickness range = { 0.25 0.5 } } }
+	eye_accessory = { 100 = { name = normal_eyes range = { 1.0 1.0 } } }
+	eyelashes_accessory = { 100 = { name = normal_eyelashes range = { 1.0 1.0 } } }
+
+	# --- Глаза Локи: светло-зелёные / янтарные / серые / льдисто-голубые ---
+	eye_color = {
+		40 = { 0.46 0.15 0.46 0.35 }
+		25 = { 0.32 0.2 0.32 0.45 }
+		20 = { 0.99 0.1 1.0 0.25 }
+		15 = { 0.8 0.1 0.8 0.3 }
+	}
+}
+
+mc_loki_pale_white = {
+	template = "mc_loki_template"
+	skin_color = { 10 = { 0.0 0.05 0.12 0.2 } }
+	hair_color = { 10 = { 0.0 0.08 0.12 0.25 } }
 }
 
 mc_loki_pale_red = {
-    template = {
-        skin_color = { 0 20 }
-        hair_color = { 100 140 }       # медно-рыжий пояс палитры
-        eye_color  = { 120 200 }       # светлая/цветная зона, без чёрного конца
-
-        gene_bs_body_type              = { body_thin 100 200 }
-        gene_bs_nose_width             = { nose_width_neg 100 180 }
-        gene_bs_jaw_width              = { jaw_width_neg 100 180 }
-        gene_bs_chin_width             = { chin_width_neg 80 160 }
-        gene_bs_cheek_width            = { cheek_width_neg 60 140 }
-        gene_bs_cheekbone_height       = { cheekbone_height_pos 60 140 }
-        gene_bs_mouth_width            = { mouth_width_neg 40 100 }
-        gene_bs_mouth_upper_lip_size   = { mouth_upper_lip_size_neg 80 160 }
-        gene_bs_mouth_lower_lip_size   = { mouth_lower_lip_size_neg 80 160 }
-    }
+	template = "mc_loki_template"
+	skin_color = { 10 = { 0.0 0.05 0.12 0.2 } }
+	hair_color = { 10 = { 0.85 0.15 1.0 0.45 } }
 }
