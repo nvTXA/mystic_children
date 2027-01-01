@@ -1,0 +1,68 @@
+mc_loki_norse_hair_male = {
+    usage = game
+    priority = 100
+    mc_loki_norse_hair_male = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = male_hair_norse      # ← подставь точный subgroup из редактора
+                range = { 0 1 }
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 200
+                is_female = no
+                culture = culture:mc_loki_children
+            }
+        }
+    }
+}
+
+mc_loki_norse_hair_female = {
+    usage = game
+    priority = 100
+    mc_loki_norse_hair_female = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = female_hair_norse    # ← точный subgroup из редактора
+                range = { 0 1 }
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 200
+                is_female = yes
+                culture = culture:mc_loki_children
+            }
+        }
+    }
+}
+
+mc_loki_norse_beard = {
+    usage = game
+    priority = 100
+    mc_loki_norse_beard = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = beards
+                template = male_beard_norse     # ← точный subgroup из редактора
+                range = { 0 1 }
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 200
+                is_female = no
+                culture = culture:mc_loki_children
+            }
+        }
+    }
+}

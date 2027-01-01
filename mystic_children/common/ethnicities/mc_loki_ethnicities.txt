@@ -1,0 +1,35 @@
+mc_loki_pale_white = {
+    template = {
+        skin_color = { 0 20 }          # крайне светлый конец палитры (фарфор)
+        hair_color = { 235 255 }       # платина / белый
+        eye_color  = { 120 200 }       # светлая/цветная зона, без чёрного конца
+
+        gene_bs_body_type              = { body_thin 100 200 }
+        gene_bs_nose_width             = { nose_width_neg 100 180 }
+        gene_bs_jaw_width              = { jaw_width_neg 100 180 }
+        gene_bs_chin_width             = { chin_width_neg 80 160 }
+        gene_bs_cheek_width            = { cheek_width_neg 60 140 }
+        gene_bs_cheekbone_height       = { cheekbone_height_pos 60 140 }
+        gene_bs_mouth_width            = { mouth_width_neg 40 100 }
+        gene_bs_mouth_upper_lip_size   = { mouth_upper_lip_size_neg 80 160 }
+        gene_bs_mouth_lower_lip_size   = { mouth_lower_lip_size_neg 80 160 }
+    }
+}
+
+mc_loki_pale_red = {
+    template = {
+        skin_color = { 0 20 }
+        hair_color = { 100 140 }       # медно-рыжий пояс палитры
+        eye_color  = { 120 200 }       # светлая/цветная зона, без чёрного конца
+
+        gene_bs_body_type              = { body_thin 100 200 }
+        gene_bs_nose_width             = { nose_width_neg 100 180 }
+        gene_bs_jaw_width              = { jaw_width_neg 100 180 }
+        gene_bs_chin_width             = { chin_width_neg 80 160 }
+        gene_bs_cheek_width            = { cheek_width_neg 60 140 }
+        gene_bs_cheekbone_height       = { cheekbone_height_pos 60 140 }
+        gene_bs_mouth_width            = { mouth_width_neg 40 100 }
+        gene_bs_mouth_upper_lip_size   = { mouth_upper_lip_size_neg 80 160 }
+        gene_bs_mouth_lower_lip_size   = { mouth_lower_lip_size_neg 80 160 }
+    }
+}

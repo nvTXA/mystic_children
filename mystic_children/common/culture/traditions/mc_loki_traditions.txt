@@ -1,0 +1,47 @@
+tradition_mc_loki_blood = {
+    category = societal
+
+    parameters = {
+        mc_mystic_people = yes                      # маркер всех мистических народов мода
+        positive_congenital_traits_more_common = yes  # благословенная кровь: позитивные черты чаще
+        negative_congenital_traits_less_common = yes  # ...негативные реже
+    }
+
+    partners = {
+        number_of_spouses = 20      # полные супруги: полигамия до 20 у всех рангов
+        number_of_consorts = 20     # наложницы: тоже до 20 у всех рангов
+    }
+
+    character_modifier = {
+        fertility = 0.10
+        monthly_piety_gain_mult = 0.05
+        same_culture_opinion = 5
+        dynasty_opinion = 5
+    }
+
+    cost = { prestige = 1500 }
+    ai_will_do = { value = 100 }
+}
+
+tradition_mc_wandering_masks = {
+    category = societal
+
+    parameters = {
+        mc_unlock_shapeshifting_decision = yes   # ключ к будущему решению «сменить облик»
+        mc_wandering_singers = yes               # хук для евентов фестиваля/певцов
+        poet_trait_more_common = yes             # ванильный флаг: поэты рождаются чаще
+    }
+
+    character_modifier = {
+        intrigue = 2
+        scheme_secrecy_add = 10
+        hostile_scheme_power_add = 5
+        monthly_prestige_gain_mult = 0.10
+        courtier_and_guest_opinion = 5
+        embarkation_cost_mult = -0.5             # морская часть бывших «Мореходов»
+        travel_speed_mult = 0.1
+    }
+
+    cost = { prestige = 1500 }
+    ai_will_do = { value = 100 }
+}

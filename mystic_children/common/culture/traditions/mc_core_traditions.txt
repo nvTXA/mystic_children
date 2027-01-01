@@ -1,0 +1,16 @@
+tradition_mc_mystic_blood = {
+    category = societal
+    
+    # Маркер для скриптов. Религия и ивенты будут проверять его через 
+    # has_cultural_parameter = mc_mystic_people
+    parameters = {
+        mc_mystic_people = yes
+    }
+    
+    character_modifier = {
+        monthly_piety_gain_mult = 0.05
+    }
+    
+    cost = { prestige = 500 }
+    ai_will_do = { value = 0 } # ИИ не будет пытаться взять её сам, она выдаётся при создании
+}

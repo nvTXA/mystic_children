@@ -1,0 +1,14 @@
+# 867 год (Эпоха викингов)
+867.1.1 = {
+    culture = mc_loki_children
+    religion = norse_pagan # Пока религию не сделали, оставляем ванильную, чтобы не было крашей
+    
+    # Пример назначения правителя (нужно будет создать персонажа в history/characters/)
+    # holder = mc_loki_ruler_867 
+}
+
+# 1066 год (Старт классической кампании)
+1066.1.1 = {
+    culture = mc_loki_children
+    religion = norse_pagan
+}

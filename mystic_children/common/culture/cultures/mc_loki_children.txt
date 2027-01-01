@@ -1,0 +1,31 @@
+mc_loki_children = {
+    color = { 0.35 0.1 0.5 }
+    created = 800.1.1
+    parents = { norse }
+
+    ethos = ethos_bellicose              # свой этос вернём позже, сейчас главное стабильность
+    heritage = heritage_north_germanic
+    language = language_norse
+    martial_custom = martial_custom_equal
+    head_determination = head_determination_domain
+
+    traditions = {
+        tradition_mc_loki_blood
+        tradition_mc_wandering_masks
+    }
+
+    name_list = name_list_norse
+
+    # АКТУАЛЬНЫЙ синтаксис графики (1.21): списки, первый ключ = графическая культура
+    coa_gfx = { norse_coa_gfx western_coa_gfx }
+    building_gfx = { norse_building_gfx }
+    clothing_gfx = { northern_clothing_gfx }
+    unit_gfx = { norse_unit_gfx }
+    house_coa_frame = house_frame_05
+
+    ethnicities = {
+        60 = mc_loki_pale_white
+        40 = mc_loki_pale_red
+    }
+}
+}
