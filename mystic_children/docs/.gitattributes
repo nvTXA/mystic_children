@@ -1,0 +1,5 @@
+# .gitattributes
+* text=auto
+*.dds binary
+*.png binary
+# .yml остаётся text: git не трогает BOM; следи, чтобы РЕДАКТОР его не снимал
