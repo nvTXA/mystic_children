@@ -1,0 +1,89 @@
+# Mystic Children — слой Локи поверх любой DNA (включая историческую 867/1066).
+# Механизм AGOT/LoV: morph replace(template+value) / modify_multiply; human={} обязателен (1.21).
+# Общий: фарфор, светлые волосы, льдистые глаза, высокий рост. Мужчины: точёный трикстер.
+# Женщины: одобренный мягкий рецепт. gene_height: выше value = выше рост.
+
+# --- Общий слой ---
+mc_loki_base_layer = {
+	usage = game
+	priority = 110
+	mc_loki_base_layer = {
+		dna_modifiers = {
+			human = {
+				color = { mode = replace gene = skin_color x = 0.4 y = 0.02 }
+				color = { mode = modify gene = hair_color y = -0.25 }
+				color = { mode = replace gene = eye_color x = 0.85 y = 0.15 }
+				# Рост: все Дети Локи высокие
+				morph = { mode = replace gene = gene_height template = normal_height value = 0.75 }
+			}
+		}
+		weight = { base = 0 modifier = { add = 200 culture = culture:mc_loki_children } }
+	}
+}
+
+# --- Мужчины: красивый точёный трикстер ---
+mc_loki_male_face = {
+	usage = game
+	priority = 111
+	mc_loki_male_face = {
+		dna_modifiers = {
+			human = {
+				morph = { mode = replace gene = complexion template = complexion_beauty_1 value = 0.8 }
+				morph = { mode = replace gene = gene_head_height template = head_height_pos value = 0.58 }
+				morph = { mode = replace gene = gene_jaw_height template = jaw_height_pos value = 0.5 }
+				morph = { mode = replace gene = gene_forehead_height template = forehead_height_pos value = 0.5 }
+				morph = { mode = replace gene = gene_neck_length template = neck_length_pos value = 0.55 }
+				morph = { mode = replace gene = gene_chin_width template = chin_width_neg value = 0.62 }
+				morph = { mode = replace gene = gene_jaw_width template = jaw_width_neg value = 0.52 }
+				morph = { mode = replace gene = gene_jaw_angle template = jaw_angle_pos value = 0.5 }
+				morph = { mode = replace gene = gene_bs_jaw_def template = jaw_def_pos value = 0.72 }
+				morph = { mode = replace gene = gene_chin_forward template = chin_forward_pos value = 0.55 }
+				morph = { mode = replace gene = gene_bs_cheek_height template = cheek_height_pos value = 0.5 }
+				morph = { mode = replace gene = gene_bs_cheek_width template = cheek_width_neg value = 0.05 }
+				morph = { mode = replace gene = gene_bs_cheek_forward template = cheek_forward_pos value = 0.15 }
+				morph = { mode = replace gene = face_detail_cheek_def template = cheek_def_01 value = 0.5 }
+				morph = { mode = replace gene = face_detail_cheek_fat template = cheek_fat_01_neg value = 0.25 }
+				morph = { mode = replace gene = gene_bs_nose_length template = nose_length_pos value = 0.3 }
+				morph = { mode = replace gene = gene_bs_nose_profile template = nose_profile_neg value = 0.3 }
+				morph = { mode = replace gene = gene_bs_nose_ridge_width template = nose_ridge_width_neg value = 0.25 }
+				morph = { mode = replace gene = gene_bs_nose_tip_width template = nose_tip_width_neg value = 0.25 }
+				morph = { mode = replace gene = gene_bs_nose_size template = nose_size_neg value = 0.15 }
+				morph = { mode = replace gene = gene_mouth_width template = mouth_width_neg value = 0.45 }
+				morph = { mode = replace gene = gene_mouth_upper_lip_size template = mouth_upper_lip_size_neg value = 0.45 }
+				morph = { mode = replace gene = gene_mouth_lower_lip_size template = mouth_lower_lip_size_pos value = 0.45 }
+				morph = { mode = replace gene = gene_mouth_corner_height template = mouth_corner_height_pos value = 0.5 }
+				morph = { mode = replace gene = gene_eye_depth template = eye_depth_pos value = 0.55 }
+				morph = { mode = replace gene = gene_eye_shut template = eye_shut_pos value = 0.3 }
+				morph = { mode = replace gene = gene_eye_height template = eye_height_pos value = 0.55 }
+				morph = { mode = replace gene = gene_bs_forehead_brow_forward template = forehead_brow_forward_pos value = 0.15 }
+				morph = { mode = replace gene = gene_forehead_brow_height template = forehead_brow_height_pos value = 0.55 }
+				morph = { mode = replace gene = gene_eyebrows_shape template = avg_spacing_avg_thickness value = 0.6 }
+				morph = { mode = replace gene = gene_eyebrows_fullness template = layer_2_high_thickness value = 0.5 }
+			}
+		}
+		weight = { base = 0 modifier = { add = 200 culture = culture:mc_loki_children is_female = no } }
+	}
+}
+
+# --- Женщины: одобренный вариант ---
+mc_loki_female_face = {
+	usage = game
+	priority = 111
+	mc_loki_female_face = {
+		dna_modifiers = {
+			human = {
+				morph = { mode = replace gene = gene_chin_width template = chin_width_neg value = 0.68 }
+				morph = { mode = replace gene = gene_jaw_width template = jaw_width_neg value = 0.56 }
+				morph = { mode = replace gene = gene_mouth_width template = mouth_width_neg value = 0.45 }
+				morph = { mode = replace gene = gene_bs_nose_tip_width template = nose_tip_width_neg value = 0.25 }
+				morph = { mode = replace gene = gene_bs_nose_size template = nose_size_neg value = 0.15 }
+				morph = { mode = replace gene = gene_bs_cheek_width template = cheek_width_neg value = 0.05 }
+				morph = { mode = replace gene = gene_bs_cheek_height template = cheek_height_pos value = 0.4 }
+				morph = { mode = replace gene = face_detail_cheek_fat template = cheek_fat_01_neg value = 0.4 }
+				morph = { mode = modify_multiply gene = gene_bs_jaw_def value = 0.0 }
+				morph = { mode = modify_multiply gene = gene_bs_forehead_brow_forward value = 0.0 }
+			}
+		}
+		weight = { base = 0 modifier = { add = 200 culture = culture:mc_loki_children is_female = yes } }
+	}
+}

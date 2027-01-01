@@ -1,28 +1,30 @@
-# Mystic Children — норвежские причёски/бороды для Детей Локи.
-# Шаблоны — реальные subgroup из актуальных DNA (ck3dna, ноябрь 2026):
-#   northern_hairstyles_straight, western_beards_straight.
-# Заглушки male_hair_norse/female_hair_norse/male_beard_norse не существовали.
-# Один блок причёсок покрывает оба пола (подгруппа содержит m/f варианты).
+# Mystic Children — причёски/бороды. human={} обязателен (1.21).
+# Женщины: только европейские (western_hairstyles_wavy — ванильный женский DNA Sichelgaita).
+# Мужчины: норвежские (northern_hairstyles_straight — The Hunter). Борода: western_beards_straight.
 
-mc_loki_northern_hair = {
+mc_loki_male_hair = {
 	usage = game
 	priority = 100
-	mc_loki_northern_hair = {
+	mc_loki_male_hair = {
 		dna_modifiers = {
-			accessory = {
-				mode = add
-				gene = hairstyles
-				template = northern_hairstyles_straight
-				range = { 0 1 }
+			human = {
+				accessory = { mode = add gene = hairstyles template = northern_hairstyles_straight range = { 0 1 } }
 			}
 		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 200
-				culture = culture:mc_loki_children
+		weight = { base = 0 modifier = { add = 200 culture = culture:mc_loki_children is_female = no } }
+	}
+}
+
+mc_loki_female_hair = {
+	usage = game
+	priority = 100
+	mc_loki_female_hair = {
+		dna_modifiers = {
+			human = {
+				accessory = { mode = add gene = hairstyles template = western_hairstyles_wavy range = { 0 1 } }
 			}
 		}
+		weight = { base = 0 modifier = { add = 200 culture = culture:mc_loki_children is_female = yes } }
 	}
 }
 
@@ -31,20 +33,10 @@ mc_loki_northern_beard = {
 	priority = 100
 	mc_loki_northern_beard = {
 		dna_modifiers = {
-			accessory = {
-				mode = add
-				gene = beards
-				template = western_beards_straight
-				range = { 0 1 }
+			human = {
+				accessory = { mode = add gene = beards template = western_beards_straight range = { 0 1 } }
 			}
 		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 200
-				is_female = no
-				culture = culture:mc_loki_children
-			}
-		}
+		weight = { base = 0 modifier = { add = 200 is_female = no culture = culture:mc_loki_children } }
 	}
 }
